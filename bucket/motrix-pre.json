@@ -1,12 +1,12 @@
 {
-    "version": "2.5.1",
+    "version": "2.5.2",
     "description": "A full-featured download manager (Pre-release).",
     "homepage": "https://motrix.app",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/agalwood/Motrix/releases/download/v2.5.1/Motrix-2.5.1-win.zip",
-            "hash": "75dcf02df782d666b1d4eac3946b94b2ed0608cfb4590be534a3068b5ef8bca9"
+            "url": "https://github.com/agalwood/Motrix/releases/download/v2.5.2/Motrix-2.5.2-win.zip",
+            "hash": "93af08584a3bfdc82e713c0e2258160900969fae0eb559ebcce3e179d51ac58a"
         }
     },
     "shortcuts": [
