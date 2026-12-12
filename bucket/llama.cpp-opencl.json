@@ -1,12 +1,12 @@
 {
-    "version": "b13159",
+    "version": "b13171",
     "description": "Inference of LLaMA model in pure C/C++ (OpenCL for Adreno GPUs)",
     "homepage": "https://github.com/ggml-org/llama.cpp",
     "license": "MIT",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13159/llama-b13159-bin-win-opencl-adreno-arm64.zip",
-            "hash": "348f1f8eb52898be70cad8613928c58546d52a8ff692ade830d8eae9bb3ea72e"
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13171/llama-b13171-bin-win-opencl-adreno-arm64.zip",
+            "hash": "a1dd29c2781494c6e24f7eb8b40d43bbc0e907513dd93adcf77673291f638bcf"
         }
     },
     "bin": [
