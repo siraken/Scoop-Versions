@@ -1,18 +1,18 @@
 {
     "homepage": "https://rclone.org",
     "description": "rsync for cloud storage",
-    "version": "1.77.0-beta.10907.d281d507e",
+    "version": "1.77.0-beta.10938.b65a1e178",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://beta.rclone.org/v1.77.0-beta.10907.d281d507e/rclone-v1.77.0-beta.10907.d281d507e-windows-amd64.zip",
-            "extract_dir": "rclone-v1.77.0-beta.10907.d281d507e-windows-amd64",
-            "hash": "8165fb2193a861ae1ca4b67d9949c26ae46329ff727041c1eba8432c3660e21a"
+            "url": "https://beta.rclone.org/v1.77.0-beta.10938.b65a1e178/rclone-v1.77.0-beta.10938.b65a1e178-windows-amd64.zip",
+            "extract_dir": "rclone-v1.77.0-beta.10938.b65a1e178-windows-amd64",
+            "hash": "bb7ad68f76c006e6505716f4c975fc8e59bb861c04b905035c8182eac134feae"
         },
         "32bit": {
-            "url": "https://beta.rclone.org/v1.77.0-beta.10907.d281d507e/rclone-v1.77.0-beta.10907.d281d507e-windows-386.zip",
-            "extract_dir": "rclone-v1.77.0-beta.10907.d281d507e-windows-386",
-            "hash": "446d119de3bf1a8b098c126511d57338cb434249ca87a747220cd692b15e8817"
+            "url": "https://beta.rclone.org/v1.77.0-beta.10938.b65a1e178/rclone-v1.77.0-beta.10938.b65a1e178-windows-386.zip",
+            "extract_dir": "rclone-v1.77.0-beta.10938.b65a1e178-windows-386",
+            "hash": "ea6cc0663d8e2cc1eb99ae5b69bff9fe30266df0fdac62ce842e60c18ffb5836"
         }
     },
     "bin": [
